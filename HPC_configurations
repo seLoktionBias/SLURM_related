@@ -1,0 +1,5 @@
+#These are the configurations of our HPC. This can come handy in optimizing the script
+Max array size = 10000
+Max CPU/nod= 48 avg
+Memory/node ~ 376 GB
+Memory/CPU ~ 7.83GB/CPU
