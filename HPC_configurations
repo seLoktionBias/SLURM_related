@@ -3,3 +3,9 @@ Max array size = 10000
 Max CPU/nod= 48 avg
 Memory/node ~ 376 GB
 Memory/CPU ~ 7.83GB/CPU
+
+Maximum submitted jobs/array tasks per user = 20,000
+Maximum CPUs usable per user under normal QOS = 2,880
+
+##This means you can submit max 2 jobs with --array=1-10000
+##Even if only 10 jobs are running from them, it counts total submitted jobs.
