@@ -1,2 +1,6 @@
 #If you submitted a job with 5 parallel runs from array (--array=1-100%5), but now you want to change it to 20 do it by:
 scontrol update JobId=<jID> ArrayTaskThrottle=20
+
+
+##Check QOS quota limit
+sacctmgr show qos normal
